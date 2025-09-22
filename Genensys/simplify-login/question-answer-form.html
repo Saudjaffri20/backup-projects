@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Well-being Check Form</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f2f5;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    .accordion-card {
+      background-color: #fff;
+      padding: 20px;
+      margin-bottom: 16px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .accordion-card select {
+      width: 100px;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    .question-text {
+      margin-bottom: 12px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 14px 25px;
+      background-color: #007bff;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Well-being Check Form</h2>
+    <form>
+      <!-- Patient Info -->
+      <div class="form-group">
+        <label for="patientName">Patient Name</label>
+        <input type="text" id="patientName" name="patientName" required>
+      </div>
+
+      <div class="form-group">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender" required>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <!-- Questions with dropdowns -->
+      <div class="accordion-card">
+        <div class="question-text">
+          Have you been experiencing more stress than usual?<br />
+          ¿Ha estado experimentando más estrés de lo habitual?
+        </div>
+        <select name="stress">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Do you find it difficult to complete tasks at home or work?<br />
+          ¿Le resulta difícil completar tareas en el hogar o el trabajo?
+        </div>
+        <select name="tasks">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Do you experience nervousness or sadness?<br />
+          ¿Experimenta nerviosismo o tristeza?
+        </div>
+        <select name="nervousness">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Have you experienced jobloss?<br />
+          ¿Ha perdido su empleo recientemente?
+        </div>
+        <select name="jobloss">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Are you struggling in your relationships?<br />
+          ¿Está teniendo dificultades en sus relaciones personales?
+        </div>
+        <select name="relationships">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Do you find yourself worrying a lot about your future?<br />
+          ¿Se encuentra preocupándose mucho por su futuro?
+        </div>
+        <select name="worry">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Are you having trouble sleeping?<br />
+          ¿Está teniendo problemas para dormir?
+        </div>
+        <select name="sleeping">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Are you experiencing difficulty obtaining food for you and your family?<br />
+          ¿Está experimentando dificultades para obtener alimentos para usted y su familia?
+        </div>
+        <select name="food">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Do you feel safe at home?<br />
+          ¿Se siente seguro/a en su hogar?
+        </div>
+        <select name="safe_home">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="accordion-card">
+        <div class="question-text">
+          Would you like help sorting through some of these difficulties?<br />
+          ¿Le gustaría recibir ayuda para manejar algunas de estas dificultades?
+        </div>
+        <select name="help">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+
+</html>
